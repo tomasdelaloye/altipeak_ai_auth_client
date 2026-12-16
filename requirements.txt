@@ -1,1 +1,2 @@
 altipeak-ai-auth @ git+https://github.com/tomasdelaloye/altipeak_ai_auth.git@main
+httpx>=0.29,<1
